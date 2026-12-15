@@ -1,0 +1,27 @@
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Foundry generated files
+out/
+cache/
+broadcast/
+
+# Node.js dependencies
+node_modules/
+
+# Local dependency and VM state
+.deps/
+.states/
+
+# Generated artifacts
+artifacts/
